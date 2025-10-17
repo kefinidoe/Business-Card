@@ -1,0 +1,70 @@
+/* Styling for the profile image */
+.profile{
+    width: 200px;
+    height: 250px;
+    /* display: inline; is removed as flexbox handles this better */
+    padding-top: 30px;
+    padding-left: 40px;
+    border-radius: 20px;
+    /* Removed margin-top: 10px; to let flexbox handle alignment */
+    object-fit: cover; /* Ensures the image covers the area without distortion */
+}
+
+/* Styling for the main card container */
+.container{
+    border-radius: 30px;
+    margin-top: 150px;
+    width: 700px;
+    /* display: block; is redundant when followed by display: flex; */
+    background-color: rgb(95, 12, 6);
+    height: 300px;
+    display: flex; /* This is the key for side-by-side layout */
+    margin-left: auto;
+    margin-right: auto; /* Centers the container horizontally */
+    /* text-align: center; will center text within its parent, but you need align-items for flex children */
+    align-items: center; /* Vertically aligns the items (image and text div) in the center */
+    border-bottom: 6px solid rgb(194, 142, 46);
+    padding: 0 20px; /* Add some horizontal padding inside the container */
+}
+
+/* A new div to wrap your text content for better alignment */
+.info-group {
+    /* Allows the text block to take up the remaining space */
+    flex-grow: 1; 
+    /* Center the text content within this block */
+    text-align: left; 
+    padding-left: 20px; /* Space between the image and the text */
+}
+
+/* Styling for the name */
+.name{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(194, 142, 46);
+    font-size: 50px;
+    font-weight: bold;
+    /* float: right; is removed, as it conflicts with flexbox layout */
+    margin-top: 0; /* Remove default margin for h1 to avoid layout issues */
+    margin-bottom: 5px;
+}
+
+/* Styling for the body */
+body{
+    margin: 20px;
+    background-color: #f4f4f4; /* Added a light background for visibility */
+}
+
+/* Styling for the job title */
+.job{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(194, 142, 46);
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+/* Styling for generic paragraphs (location, website) */
+p{
+    font-style: oblique;
+    font-size: medium;
+    color: white; /* Added color for better contrast against the background */
+    margin-bottom: 5px;
+}
